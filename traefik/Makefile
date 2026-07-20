@@ -10,9 +10,5 @@ rm:
 	@ docker stack rm traefik
 deploy:
 	@ docker stack deploy -c stack.yml traefik
-portainer:
-	@ docker stack deploy -c stack.yml portainer
 label:
 	@ docker node update --label-add onlyproxy=true proxy
-rm-portainer:
-	@ docker stack rm portainer
